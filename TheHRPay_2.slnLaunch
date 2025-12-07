@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TheHRPayAuthentication\\TheHRPayAuthentication.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

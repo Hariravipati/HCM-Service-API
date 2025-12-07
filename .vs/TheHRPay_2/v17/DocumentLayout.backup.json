@@ -1,0 +1,448 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project-2025\\TheHRPay_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\masterdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\masterdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\dcapayrollsetupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\dcapayrollsetupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\implementations\\dcapayrollrulessetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\implementations\\dcapayrollrulessetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\interfaces\\idcapayrollrulessetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\interfaces\\idcapayrollrulessetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\implementations\\clientsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\implementations\\clientsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\interfaces\\iorganizationsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\interfaces\\iorganizationsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\interfaces\\imasterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\interfaces\\imasterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\interfaces\\iclientsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\interfaces\\iclientsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\models\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\models\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\implementations\\masterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\implementations\\masterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209F5073-60F1-766D-38C7-2E1E0A347035}|Authentication\\Authentication.csproj|d:\\project-2025\\thehrpay_2\\authentication\\icustomauthenticationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209F5073-60F1-766D-38C7-2E1E0A347035}|Authentication\\Authentication.csproj|solutionrelative:authentication\\icustomauthenticationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209F5073-60F1-766D-38C7-2E1E0A347035}|Authentication\\Authentication.csproj|d:\\project-2025\\thehrpay_2\\authentication\\basicauthenticationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209F5073-60F1-766D-38C7-2E1E0A347035}|Authentication\\Authentication.csproj|solutionrelative:authentication\\basicauthenticationoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\models\\dcapayrollrulesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\models\\dcapayrollrulesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\models\\mastermodle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\models\\mastermodle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\thehrpayadminportalservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\thehrpayadminportalservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0F2A29-1DF2-4862-9856-6567F6D92467}|TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthenticationservice\\thehrpayauthenticationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1A0F2A29-1DF2-4862-9856-6567F6D92467}|TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj|solutionrelative:thehrpayauthenticationservice\\thehrpayauthenticationservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\organizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportalservice\\models\\organizationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159BD9C5-2E07-4259-B6CD-87EA7B9B42CE}|TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj|solutionrelative:thehrpayadminportalservice\\models\\organizationmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C8ED949-3228-4D6C-8F3A-16405296625B}|DBHelper.cs\\DBHelper.cs.csproj|d:\\project-2025\\thehrpay_2\\dbhelper.cs\\interfaces\\iconnectionstringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C8ED949-3228-4D6C-8F3A-16405296625B}|DBHelper.cs\\DBHelper.cs.csproj|solutionrelative:dbhelper.cs\\interfaces\\iconnectionstringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Program.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Program.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Program.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-13T04:43:03.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientSetup.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\ClientSetup.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Implementations\\ClientSetup.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\ClientSetup.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Implementations\\ClientSetup.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T10:28:27.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DcaPayrollRulesSetup.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\DcaPayrollRulesSetup.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Implementations\\DcaPayrollRulesSetup.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\DcaPayrollRulesSetup.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Implementations\\DcaPayrollRulesSetup.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:22:02.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDcaPayrollRulesSetup.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IDcaPayrollRulesSetup.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Interfaces\\IDcaPayrollRulesSetup.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IDcaPayrollRulesSetup.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Interfaces\\IDcaPayrollRulesSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:15:35.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DcaPayrollSetupController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\DcaPayrollSetupController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\DcaPayrollSetupController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\DcaPayrollSetupController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\DcaPayrollSetupController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:27:39.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:10:13.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MasterDataController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\MasterDataController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\MasterDataController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\MasterDataController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\MasterDataController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:48:24.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrganizationSetup.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IOrganizationSetup.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Interfaces\\IOrganizationSetup.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IOrganizationSetup.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Interfaces\\IOrganizationSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:38:15.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMasterData.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IMasterData.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Interfaces\\IMasterData.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IMasterData.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Interfaces\\IMasterData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T11:01:59.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IClientSetup.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IClientSetup.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Interfaces\\IClientSetup.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Interfaces\\IClientSetup.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Interfaces\\IClientSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T10:24:12.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientModel.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\ClientModel.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Models\\ClientModel.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\ClientModel.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Models\\ClientModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T10:27:12.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MasterData.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\MasterData.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Implementations\\MasterData.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Implementations\\MasterData.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Implementations\\MasterData.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T11:18:13.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\appsettings.json",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\appsettings.json",
+              "RelativeToolTip": "TheHRPayAdminPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-13T15:20:41.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BasicAuthenticationOptions.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\Authentication\\BasicAuthenticationOptions.cs",
+              "RelativeDocumentMoniker": "Authentication\\BasicAuthenticationOptions.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\Authentication\\BasicAuthenticationOptions.cs",
+              "RelativeToolTip": "Authentication\\BasicAuthenticationOptions.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAnwFgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T14:25:08.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DcaPayrollRulesModel.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\DcaPayrollRulesModel.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Models\\DcaPayrollRulesModel.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\DcaPayrollRulesModel.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Models\\DcaPayrollRulesModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:17:26.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICustomAuthenticationManager.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\Authentication\\ICustomAuthenticationManager.cs",
+              "RelativeDocumentMoniker": "Authentication\\ICustomAuthenticationManager.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\Authentication\\ICustomAuthenticationManager.cs",
+              "RelativeToolTip": "Authentication\\ICustomAuthenticationManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAnwCQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T14:25:08.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MasterModle.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\MasterModle.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Models\\MasterModle.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\MasterModle.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Models\\MasterModle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T11:09:19.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TheHRPayAdminPortalService.csproj",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\TheHRPayAdminPortalService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-19T11:15:47.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T12:29:37.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrganizationModel.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\OrganizationModel.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortalService\\Models\\OrganizationModel.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortalService\\Models\\OrganizationModel.cs",
+              "RelativeToolTip": "TheHRPayAdminPortalService\\Models\\OrganizationModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-19T11:07:48.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TheHRPayAuthenticationService.csproj",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj",
+              "RelativeDocumentMoniker": "TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj",
+              "RelativeToolTip": "TheHRPayAuthenticationService\\TheHRPayAuthenticationService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-03T12:18:07.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrganizationController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\OrganizationController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\OrganizationController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\OrganizationController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\OrganizationController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwC8AAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T09:38:08.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\appsettings.json",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\appsettings.json",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\appsettings.json",
+              "RelativeToolTip": "TheHRPayAuthentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-14T15:15:25.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Program.cs",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\Program.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Program.cs",
+              "RelativeToolTip": "TheHRPayAuthentication\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T07:40:45.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IConnectionStringService.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\DBHelper.cs\\Interfaces\\IConnectionStringService.cs",
+              "RelativeDocumentMoniker": "DBHelper.cs\\Interfaces\\IConnectionStringService.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\DBHelper.cs\\Interfaces\\IConnectionStringService.cs",
+              "RelativeToolTip": "DBHelper.cs\\Interfaces\\IConnectionStringService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T15:11:09.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

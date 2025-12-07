@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project-2025\\TheHRPay_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\controllers\\roleauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\controllers\\roleauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\thehrpayauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\thehrpayauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|d:\\project-2025\\thehrpay_2\\thehrpayadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1E45BF-00A0-40EC-93E3-785947E5959C}|TheHRPayAdminPortal\\TheHRPayAdminPortal.csproj|solutionrelative:thehrpayadminportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|d:\\project-2025\\thehrpay_2\\onboardingservice\\implementations\\clientonboardingmasters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|solutionrelative:onboardingservice\\implementations\\clientonboardingmasters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|d:\\project-2025\\thehrpay_2\\onboardingservice\\onboardingservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|solutionrelative:onboardingservice\\onboardingservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5403EB25-3764-48CC-A947-018796BC7BA9}|Helpers\\Helpers.csproj|d:\\project-2025\\thehrpay_2\\helpers\\helpers.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5403EB25-3764-48CC-A947-018796BC7BA9}|Helpers\\Helpers.csproj|solutionrelative:helpers\\helpers.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|d:\\project-2025\\thehrpay_2\\onboardingservice\\onboardingservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{796D7D37-BC7B-4260-9D5C-4F2C9E015D1E}|OnBoardingService\\OnBoardingService.csproj|solutionrelative:onboardingservice\\onboardingservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|d:\\project-2025\\thehrpay_2\\onboarding-service\\onboarding.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|solutionrelative:onboarding-service\\onboarding.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|d:\\project-2025\\thehrpay_2\\onboarding-service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|solutionrelative:onboarding-service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|d:\\project-2025\\thehrpay_2\\thehrpayauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E5D60AF-D85D-419F-9735-1D8211C7F458}|TheHRPayAuthentication\\TheHRPayAuthentication.csproj|solutionrelative:thehrpayauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|d:\\project-2025\\thehrpay_2\\onboarding-service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|solutionrelative:onboarding-service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|d:\\project-2025\\thehrpay_2\\onboarding-service\\controllers\\onboardingmasterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5A62D1-C785-4A8E-BB98-68BF61C2D126}|OnBoarding-Service\\OnBoarding.csproj|solutionrelative:onboarding-service\\controllers\\onboardingmasterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "TheHRPayAuthentication\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:53:32.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\Controllers\\MenuController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "TheHRPayAuthentication\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:01:43.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TheHRPayAuthentication",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\TheHRPayAuthentication.csproj",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\TheHRPayAuthentication.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\TheHRPayAuthentication.csproj",
+              "RelativeToolTip": "TheHRPayAuthentication\\TheHRPayAuthentication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T08:59:36.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoleAuthentication.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\RoleAuthentication.cs",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\Controllers\\RoleAuthentication.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\Controllers\\RoleAuthentication.cs",
+              "RelativeToolTip": "TheHRPayAuthentication\\Controllers\\RoleAuthentication.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:52:02.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "TheHRPayAdminPortal\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:51:40.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Helpers",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\Helpers\\Helpers.csproj",
+              "RelativeDocumentMoniker": "Helpers\\Helpers.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\Helpers\\Helpers.csproj",
+              "RelativeToolTip": "Helpers\\Helpers.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T06:25:03.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OnBoardingService.csproj",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\OnBoardingService.csproj",
+              "RelativeDocumentMoniker": "OnBoardingService\\OnBoardingService.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\OnBoardingService.csproj",
+              "RelativeToolTip": "OnBoardingService\\OnBoardingService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T06:23:36.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OnBoardingService",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\OnBoardingService.csproj",
+              "RelativeDocumentMoniker": "OnBoardingService\\OnBoardingService.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\OnBoardingService.csproj",
+              "RelativeToolTip": "OnBoardingService\\OnBoardingService.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-05T18:15:08.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OnBoarding",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\OnBoarding.csproj",
+              "RelativeDocumentMoniker": "OnBoarding-Service\\OnBoarding.csproj",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\OnBoarding.csproj",
+              "RelativeToolTip": "OnBoarding-Service\\OnBoarding.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-05T18:13:58.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientOnboardingMasters.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\Implementations\\ClientOnboardingMasters.cs",
+              "RelativeDocumentMoniker": "OnBoardingService\\Implementations\\ClientOnboardingMasters.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoardingService\\Implementations\\ClientOnboardingMasters.cs",
+              "RelativeToolTip": "OnBoardingService\\Implementations\\ClientOnboardingMasters.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAzwFkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:57:10.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "TheHRPayAdminPortal\\appsettings.json",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAdminPortal\\appsettings.json",
+              "RelativeToolTip": "TheHRPayAdminPortal\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T18:00:35.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\appsettings.json",
+              "RelativeDocumentMoniker": "OnBoarding-Service\\appsettings.json",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\appsettings.json",
+              "RelativeToolTip": "OnBoarding-Service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T18:00:18.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\appsettings.json",
+              "RelativeDocumentMoniker": "TheHRPayAuthentication\\appsettings.json",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\TheHRPayAuthentication\\appsettings.json",
+              "RelativeToolTip": "TheHRPayAuthentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T18:00:43.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\Program.cs",
+              "RelativeDocumentMoniker": "OnBoarding-Service\\Program.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\Program.cs",
+              "RelativeToolTip": "OnBoarding-Service\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:55:28.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OnBoardingMastersController.cs",
+              "DocumentMoniker": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\Controllers\\OnBoardingMastersController.cs",
+              "RelativeDocumentMoniker": "OnBoarding-Service\\Controllers\\OnBoardingMastersController.cs",
+              "ToolTip": "D:\\Project-2025\\TheHRPay_2\\OnBoarding-Service\\Controllers\\OnBoardingMastersController.cs",
+              "RelativeToolTip": "OnBoarding-Service\\Controllers\\OnBoardingMastersController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:52:49.785Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

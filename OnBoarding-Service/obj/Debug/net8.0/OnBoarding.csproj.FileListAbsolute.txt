@@ -1,0 +1,8 @@
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.csproj.AssemblyReference.cache
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.AssemblyInfoInputs.cache
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.AssemblyInfo.cs
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.csproj.CoreCompileInputs.cache
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.MvcApplicationPartsAssemblyInfo.cs
+D:\Project-2025\TheHRPay_2\OnBoarding-Service\obj\Debug\net8.0\OnBoarding.MvcApplicationPartsAssemblyInfo.cache

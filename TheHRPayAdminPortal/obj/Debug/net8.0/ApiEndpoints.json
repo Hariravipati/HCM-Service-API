@@ -1,0 +1,287 @@
+[
+  {
+    "ContainingType": "TheHRPayClients.Controllers.ClientController",
+    "Method": "AddClientAddress",
+    "RelativePath": "api/Client/AddClientAddress",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientAddress",
+        "Type": "System.Collections.Generic.List\u00601[[TheHRPayAdminPortalService.Models.ClientAddressRequest, TheHRPayAdminPortalService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.ClientController",
+    "Method": "CreateClient",
+    "RelativePath": "api/Client/CreateClient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createClientRequest",
+        "Type": "TheHRPayAdminPortalService.Models.ClientDetailsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.ClientController",
+    "Method": "GetClientDetailsById",
+    "RelativePath": "api/Client/GetClientDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ClientId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.ClientController",
+    "Method": "UpdateClient",
+    "RelativePath": "api/Client/UpdateClient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateClientRequest",
+        "Type": "TheHRPayAdminPortalService.Models.UpdateClientRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.DcaPayrollSetupController",
+    "Method": "AddDcaPayrollRules",
+    "RelativePath": "api/DcaPayrollSetup/AddDcaPayrollRules",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientRulesMapping",
+        "Type": "System.Collections.Generic.List\u00601[[TheHRPayAdminPortalService.Models.ClientRulesMapping, TheHRPayAdminPortalService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.DcaPayrollSetupController",
+    "Method": "DeleteDcaPayrollRules",
+    "RelativePath": "api/DcaPayrollSetup/DeleteDcaPayrollRules",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CrId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.DcaPayrollSetupController",
+    "Method": "GetPayrollRulesOnClient",
+    "RelativePath": "api/DcaPayrollSetup/GetPayrollRulesOnClient",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ClientId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.MasterDataController",
+    "Method": "AddressTypes",
+    "RelativePath": "api/MasterData/AddressTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.MasterDataController",
+    "Method": "RuleCategoryMaster",
+    "RelativePath": "api/MasterData/RuleCategoryMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.MasterDataController",
+    "Method": "RuleTyepMaster",
+    "RelativePath": "api/MasterData/RuleTyepMaster",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayClients.Controllers.MasterDataController",
+    "Method": "States",
+    "RelativePath": "api/MasterData/States",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "CreateOrganization",
+    "RelativePath": "api/Organization/CreateOrganization",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "organizationSetup",
+        "Type": "TheHRPayAdminPortalService.Models.OrganizationInfo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "CreateOrganizationSourceDetails",
+    "RelativePath": "api/Organization/CreateOrganizationSourceDetails",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "organizationSourceDetails",
+        "Type": "TheHRPayAdminPortalService.Models.OrganizationSourceDetail",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "CreateOrganizationRootUser",
+    "RelativePath": "api/Organization/CreateOrgRootUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orgRootUser",
+        "Type": "TheHRPayAdminPortalService.Models.OrgRootUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "GetOrganizationsByStatus",
+    "RelativePath": "api/Organization/GetOrganizationsByStatus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Status",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "CreateOrganizationRootUser",
+    "RelativePath": "api/Organization/GetOrgRootUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RootUserid",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "UpdateOrganization",
+    "RelativePath": "api/Organization/UpdateOrganization",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "organizationSetup",
+        "Type": "TheHRPayAdminPortalService.Models.OrganizationInfo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHrAdmin.Controllers.OrganizationController",
+    "Method": "UpdateOrganizationRootUser",
+    "RelativePath": "api/Organization/UpdateOrgRootUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orgRootUser",
+        "Type": "TheHRPayAdminPortalService.Models.OrgRootUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAdminPortal.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[TheHRPayAdminPortal.WeatherForecast, TheHRPayAdminPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

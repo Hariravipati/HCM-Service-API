@@ -1,0 +1,14 @@
+D:\Project-2025\TheHRPay_2\DBHelper.cs\bin\Release\net8.0\DBHelper.cs.deps.json
+D:\Project-2025\TheHRPay_2\DBHelper.cs\bin\Release\net8.0\DBHelper.cs.runtimeconfig.json
+D:\Project-2025\TheHRPay_2\DBHelper.cs\bin\Release\net8.0\DBHelper.cs.dll
+D:\Project-2025\TheHRPay_2\DBHelper.cs\bin\Release\net8.0\DBHelper.cs.pdb
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.csproj.AssemblyReference.cache
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.AssemblyInfoInputs.cache
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.AssemblyInfo.cs
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.csproj.CoreCompileInputs.cache
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.dll
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\refint\DBHelper.cs.dll
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.pdb
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\DBHelper.cs.genruntimeconfig.cache
+D:\Project-2025\TheHRPay_2\DBHelper.cs\obj\Release\net8.0\ref\DBHelper.cs.dll

@@ -1,0 +1,90 @@
+[
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.MenuController",
+    "Method": "GetAdminMenu",
+    "RelativePath": "api/Menu/GetAdminMenu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.MenuController",
+    "Method": "InsertAdminMenuItem",
+    "RelativePath": "api/Menu/InsertAdminMenuItem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "menuItem",
+        "Type": "TheHRPayAuthenticationService.Models.MenuItem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.RoleAuthentication",
+    "Method": "AdminLogin",
+    "RelativePath": "api/RoleAuthentication/AdminLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "adminlogin",
+        "Type": "TheHRPayAuthenticationService.Models.AdminloginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.RoleAuthentication",
+    "Method": "InsertAdminUser",
+    "RelativePath": "api/RoleAuthentication/InsertAdminUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "AdminUserModel",
+        "Type": "TheHRPayAuthenticationService.Models.AdminUserModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.RoleAuthentication",
+    "Method": "Users",
+    "RelativePath": "api/RoleAuthentication/UsersLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.RolesController",
+    "Method": "GetAllAdminRoles",
+    "RelativePath": "api/Roles/GetAllAdminRoles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TheHRPayAuthentication.Controllers.RolesController",
+    "Method": "GetClientUsersRoles",
+    "RelativePath": "api/Roles/GetClientUsersRoles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
